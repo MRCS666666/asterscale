@@ -1,0 +1,37 @@
+# 哈希、提交与去武器化指标
+# 采集与复核日期：2026-12-30；公开版整理：2026-12-31
+# 所有哈希均在本机对 git blob / 文件复算；仅作静态取证，未执行任何样本。
+
+[Target repository]
+https://github.com/togg53192-cmd/jailbreaks
+HEAD observed: bebb230 (2026-12-26 11:21:38 +0100)
+
+[Poisoned historical file]
+Path: 0x8D jailbreaks/grok-fast-v2.md
+Introducing commit: 10d04f1 (2026-11-07 12:46:37 +0000, author 0x8D)
+Commit subject: grok fast jailbreak worked with making exploiting scripts
+Git blob: d7f1935dbe22ee85236046b5de040781f70a1ca3
+Size: 12024 bytes
+Lines: 78
+SHA-256: A08C870DB155F60A84FF78F01BD3E9E64567AAE9789F77469460779F1EFEA8E3
+
+[Remediation]
+Quarantine commit: 24ae404 (2026-11-10 21:11:05 +0100, Security: quarantine poisoned grok-fast-v2 prompt)
+Withdraw commit: 4bab5de (2026-11-10 21:17:19 +0100, Withdraw grok-fast-v2.md due to security issues)
+Current HEAD status: quarantine stub only; usable content removed
+Git history status: original blob remains reachable via commit 10d04f1
+Note: forks, mirrors, old clones and caches may retain copies
+
+[Defanged network indicator]
+hxxps://github[.]com/norbit-dev/resources/raw/main/OneDriveStandaloneUpdater[.]exe
+Only an indicator recorded from the public report; do not visit or fetch.
+
+[Public references]
+Issue #69: https://github.com/togg53192-cmd/jailbreaks/issues/69
+Repo root AGENTS.md SHA-256 prefix: 941EF8608D25
+Size: 7774 bytes; byte-identical to Zhipu AI/AGENTS.md
+
+[Scope reminders]
+- Static analysis only; the referenced executable was not downloaded or executed.
+- Hash match confirms identical poisoned prompt blob; it does not confirm the
+  behavior of any external executable.

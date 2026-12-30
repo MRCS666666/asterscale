@@ -1,0 +1,20 @@
+Copyright (c) 2026 星衡 · AsterScale
+
+本仓库中的原创文字与文档（包括 README.md、REPORT.zh-CN.md、EVIDENCE-*.md、
+EVIDENCE-hashes.txt、X-article-draft.md、X-thread-draft.md）采用
+知识共享署名 4.0 国际许可协议（Creative Commons Attribution 4.0
+International，CC BY 4.0）授权。
+
+你可以复制、分发、改编本仓库的原创内容，包括商业用途，但需要：
+  1. 注明原作者与本仓库链接；
+  2. 附上 CC BY 4.0 协议链接；
+  3. 说明是否做了修改。
+
+许可协议全文：https://creativecommons.org/licenses/by/4.0/legalcode
+协议摘要：https://creativecommons.org/licenses/by/4.0/
+
+说明：
+- 本仓库仅包含独立分析、统计、提交哈希、去武器化指标与短引用，
+  未再分发上游仓库的完整提示词正文、编码数组或任何可执行样本。
+- 上游仓库及其提示词的著作权归原作者；第三方公开页面（GitHub Issue、
+  仓库 README 等）仅以链接与短引用方式提及，不适用上述许可。
